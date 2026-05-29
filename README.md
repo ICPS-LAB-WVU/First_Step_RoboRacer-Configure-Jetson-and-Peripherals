@@ -1,7 +1,7 @@
 # First_Step_RoboRacer-Configure-Jetson-and-Peripherals
 
 
-# 1. Configuring the NVIDIA Jetson NX
+# 1. Configuring the NVIDIA Jetson NX 
 
 **Equipment Used:**
 
